@@ -11,9 +11,9 @@ Sara Saber ,
 Samar Khaled 
 
 
-work plan :
+work plan : making 5 educational episodes , clarifing financial concepts through carousels 
 
-roles and responsibilities: 
+roles and responsibilities: each team member create 1 video and 5 carousels 
 
 KPI's: brand awareness , engagment , content quality 
 
