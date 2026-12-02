@@ -1,20 +1,22 @@
 project name : AI-powered-personal-branding
 
-
-
 project idea : doing  personal branding for a public figure including his brand and personal identity and social media content including 
 posts, reels, educational videos, stories and it's all AI-powered
 
 team members :
- Yousef Mahmoud Shawky , Mohamed Wagdy , Sara Saber , Samar Khaled , Farah Hussein 
+Farah Hussein  ,
+Yousef Mahmoud Shawky ,
+Mohamed Wagdy ,
+Sara Saber , 
+Samar Khaled 
 
 
 work plan :
 
-roles and responsibilities:
+roles and responsibilities: 
 
-KPI's:
+KPI's: brand awareness , engagment , content quality 
 
 instructor : mohamed elaswad 
 
-project files :
+project files : https://drive.google.com/drive/folders/1prSfqHkrnb_rnyCaiaw-JZKrfOt03OuM
